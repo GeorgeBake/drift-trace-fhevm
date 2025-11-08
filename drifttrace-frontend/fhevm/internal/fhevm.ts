@@ -30,6 +30,7 @@ const isFhevmInitialized = (): boolean => {
   if (!isFhevmWindowType(window, console.log)) {
     return false;
   }
+  // Check if SDK is properly initialized
   return window.relayerSDK.__initialized__ === true;
 };
 
