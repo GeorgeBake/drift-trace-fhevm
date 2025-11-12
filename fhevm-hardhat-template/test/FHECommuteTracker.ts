@@ -34,7 +34,7 @@ describe("FHECommuteTracker", function () {
       console.warn(`This hardhat test suite cannot run on Sepolia Testnet`);
       this.skip();
     }
-
+    // Deploy fresh contract instance for each test
     ({ contract, contractAddress } = await deployFixture());
   });
 
