@@ -64,6 +64,7 @@ npm run check:static
 - ✅ EIP-6963 multi-wallet support
 - ✅ FHEVM encryption/decryption flows
 - ✅ Privacy-preserving analytics
+- ✅ Real-time commute data visualization
 
 
 
