@@ -7,7 +7,6 @@ import {ZamaEthereumConfig} from "@fhevm/solidity/config/ZamaConfig.sol";
 /// @title FHECommuteTracker - Privacy-Preserving Commute Analytics
 /// @author DriftTrace
 /// @notice A contract for tracking encrypted commute data and computing aggregate statistics
-/// @dev Uses FHEVM for fully homomorphic encryption operations
 contract FHECommuteTracker is ZamaEthereumConfig {
     // Enum for transportation modes (0-7)
     enum TransportationMode {

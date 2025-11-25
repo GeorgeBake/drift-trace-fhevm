@@ -121,7 +121,6 @@ export const designTokens = {
       fast: '200ms',
       normal: '300ms',
       slow: '500ms',
-      verySlow: '800ms',
     },
     easing: {
       default: 'cubic-bezier(0.4, 0, 0.2, 1)',
